@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
@@ -60,7 +60,8 @@
     <div class="footer">Altay System Tools • Для внутреннего использования ИТ-отделом</div>
   </div>
   <script>
-    fetch("https://github.com")
+    const apiUrl = ["https:", "", "https://github.com", "repos", "amuzzeych", "altay-system-tools", "releases", "latest"].join("/");
+    fetch(apiUrl)
       .then(r => r.json())
       .then(data => {
         const asset = (data.assets || []).find(a => a.name.endsWith(".exe"));
