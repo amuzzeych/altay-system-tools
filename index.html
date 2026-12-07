@@ -31,12 +31,12 @@
         <h1>Altay System Tools</h1>
         <p>Портативная утилита системного администратора и техподдержки</p>
       </div>
-      <span class="badge">Версия v4.1</span>
+      <span id="ver-badge" class="badge">Версия v4.1</span>
     </div>
     <div class="body">
       <div class="download-box">
-        <a id="dl-btn" class="btn" href="#">Скачать AltaySystemTools 4.1.exe</a>
-        <div class="meta">Windows 10 / 11 (x64) • Портативный EXE (21.0 МБ) • Установка не требуется</div>
+        <a id="dl-btn" class="btn" href="#">Загрузка ссылки...</a>
+        <div id="dl-meta" class="meta">Windows 10 / 11 (x64) • Портативный EXE • Установка не требуется</div>
       </div>
       <div class="grid">
         <div class="item">
@@ -60,11 +60,24 @@
     <div class="footer">Altay System Tools • Для внутреннего использования ИТ-отделом</div>
   </div>
   <script>
-    const user = "amuzzeych";
-    const repo = "altay-system-tools";
-    const tag = "v4.1";
-    const file = "AltaySystemTools.4.1.exe";
-    document.getElementById("dl-btn").href = "https://github.com" + user + "/" + repo + "/releases/download/" + tag + "/" + file;
+    fetch("https://github.com")
+      .then(r => r.json())
+      .then(data => {
+        const asset = (data.assets || []).find(a => a.name.endsWith(".exe"));
+        const btn = document.getElementById("dl-btn");
+        if (asset) {
+          btn.href = asset.browser_download_url;
+          btn.textContent = "Скачать " + asset.name;
+          const mb = (asset.size / 1048576).toFixed(1);
+          document.getElementById("dl-meta").textContent = "Windows 10 / 11 (x64) • Портативный EXE (" + mb + " МБ) • Установка не требуется";
+          document.getElementById("ver-badge").textContent = "Версия " + data.tag_name;
+        } else {
+          btn.textContent = "Файл релиза не найден";
+        }
+      })
+      .catch(() => {
+        document.getElementById("dl-btn").textContent = "Ошибка получения ссылки";
+      });
   </script>
 </body>
 </html>
