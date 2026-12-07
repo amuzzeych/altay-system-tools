@@ -14,7 +14,7 @@
     .badge { background: #1f7a4c; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 700; }
     .body { padding: 28px 32px; }
     .download-box { background: #f3faf6; border: 1px solid #bfe0cc; border-radius: 12px; padding: 22px; text-align: center; margin-bottom: 24px; }
-    .btn { display: inline-block; background: #1f7a4c; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 700; padding: 14px 32px; border-radius: 10px; transition: 0.2s; box-shadow: 0 4px 12px rgba(31, 122, 76, 0.25); }
+    .btn { display: inline-block; background: #1f7a4c; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 700; padding: 14px 32px; border-radius: 10px; transition: 0.2s; box-shadow: 0 4px 12px rgba(31, 122, 76, 0.25); cursor: pointer; }
     .btn:hover { background: #175e3a; transform: translateY(-1px); }
     .meta { font-size: 12px; color: #527362; margin-top: 10px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
@@ -35,7 +35,7 @@
     </div>
     <div class="body">
       <div class="download-box">
-        <a class="btn" href="https://github.com">Скачать AltaySystemTools 4.1.exe</a>
+        <a id="dl-btn" class="btn" href="#">Скачать AltaySystemTools 4.1.exe</a>
         <div class="meta">Windows 10 / 11 (x64) • Портативный EXE (21.0 МБ) • Установка не требуется</div>
       </div>
       <div class="grid">
@@ -59,5 +59,12 @@
     </div>
     <div class="footer">Altay System Tools • Для внутреннего использования ИТ-отделом</div>
   </div>
+  <script>
+    const user = "amuzzeych";
+    const repo = "altay-system-tools";
+    const tag = "v4.1";
+    const file = "AltaySystemTools.4.1.exe";
+    document.getElementById("dl-btn").href = "https://github.com" + user + "/" + repo + "/releases/download/" + tag + "/" + file;
+  </script>
 </body>
 </html>
