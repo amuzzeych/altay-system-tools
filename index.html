@@ -3,74 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Altay System Tools v4.1 — Панель техподдержки</title>
+  <title>Altay System Tools v5.0 — Панель техподдержки</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-    body { background: #eef7f1; color: #163324; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
-    .card { background: #ffffff; max-width: 720px; width: 100%; border-radius: 16px; box-shadow: 0 12px 32px rgba(22, 51, 36, 0.12); overflow: hidden; border: 1px solid #cce3d5; }
-    .header { background: #143624; color: #ffffff; padding: 28px 32px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-    .header h1 { font-size: 24px; font-weight: 700; letter-spacing: 0.3px; }
-    .header p { font-size: 13px; color: #a7d7bc; margin-top: 4px; }
-    .badge { background: #1f7a4c; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 700; }
-    .body { padding: 28px 32px; }
-    .download-box { background: #f3faf6; border: 1px solid #bfe0cc; border-radius: 12px; padding: 22px; text-align: center; margin-bottom: 24px; }
-    .btn { display: inline-block; background: #1f7a4c; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 700; padding: 14px 32px; border-radius: 10px; transition: 0.2s; box-shadow: 0 4px 12px rgba(31, 122, 76, 0.25); cursor: pointer; }
-    .btn:hover { background: #175e3a; transform: translateY(-1px); }
-    .meta { font-size: 12px; color: #527362; margin-top: 10px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
-    .item { background: #f9fcfa; border: 1px solid #dcebe2; border-radius: 10px; padding: 14px 16px; }
-    .item h3 { font-size: 14px; color: #143624; margin-bottom: 4px; }
-    .item p { font-size: 12.5px; color: #476656; line-height: 1.45; }
-    .footer { text-align: center; padding: 14px; font-size: 12px; color: #6c8a7a; border-top: 1px solid #e6f2eb; background: #fafdfb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #181a1d; color: #f1f5f9; line-height: 1.6; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 40px 20px; text-align: center; }
+    .badge { display: inline-block; background: #14532d; color: #4ade80; border: 1px solid #22c55e; padding: 5px 14px; border-radius: 20px; font-weight: 700; font-size: 14px; margin-bottom: 16px; }
+    h1 { font-size: 36px; font-weight: 800; margin-bottom: 10px; color: #ffffff; }
+    .sub { color: #94a3b8; font-size: 17px; margin-bottom: 28px; }
+    .dl-btn { display: inline-block; background: #1f7a4c; color: #ffffff; text-decoration: none; font-size: 18px; font-weight: 700; padding: 16px 34px; border-radius: 12px; border: 1px solid #2ecc71; transition: 0.2s; box-shadow: 0 8px 24px rgba(31, 122, 76, 0.35); }
+    .dl-btn:hover { background: #175e3a; transform: translateY(-2px); }
+    .meta { color: #94a3b8; font-size: 13px; margin-top: 12px; margin-bottom: 42px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; text-align: left; }
+    .card { background: #23262b; border: 1px solid #383e47; border-radius: 12px; padding: 20px; }
+    .card h3 { color: #2ecc71; font-size: 17px; margin-bottom: 8px; }
+    .card p { color: #cbd5e1; font-size: 14px; }
+    footer { margin-top: 48px; color: #64748b; font-size: 13px; }
   </style>
 </head>
 <body>
-  <div class="card">
-    <div class="header">
-      <div>
-        <h1>Altay System Tools</h1>
-        <p>Портативная утилита системного администратора и техподдержки</p>
+  <div class="wrap">
+    <div class="badge">Версия v5.0</div>
+    <h1>Altay System Tools</h1>
+    <p class="sub">Портативная утилита системного администратора и технической поддержки</p>
+    <a class="dl-btn" href="https://github.com">Скачать AltaySystemTools_Pro_v5_0.exe</a>
+    <p class="meta">Windows 10 / 11 (x64) • Портативный EXE • Установка не требуется</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Встроенный сканер PDF и JPEG</h3>
+        <p>Многостраничное сканирование со стекла и автоподатчика (ADF), сжатие PDF для 1С, автоконтраст, быстрое сохранение на Рабочий стол и настройка WIA в 1 клик.</p>
       </div>
-      <span class="badge">Версия v4.1</span>
+      <div class="card">
+        <h3>Фикс Принтера и общий доступ</h3>
+        <p>Очистка зависшей очереди, расшаривание принтера по сети с фиксом 0x0000011b, работа с принт-серверами и инструкции сброса для Brother, Kyocera, Ricoh и iRU.</p>
+      </div>
+      <div class="card">
+        <h3>NetGuard EDR и USB-Страж</h3>
+        <p>Контроль сетевой активности в реальном времени, глубокий эвристический анализ Ai Scan, поиск скрытых майнеров и лечение заражённых флешек.</p>
+      </div>
+      <div class="card">
+        <h3>Мониторинг железа (LIVE)</h3>
+        <p>Отображение модели CPU, ядра и год выпуска, загрузка ОЗУ, модель диска C:, время работы системы, внешний IP, провайдер и замер скорости сети.</p>
+      </div>
+      <div class="card">
+        <h3>Подключение к ПК и автозагрузка</h3>
+        <p>Быстрый поиск компьютеров в локальной сети, подключение по Shadow и RDP, чат с пользователем и удобный менеджер автозагрузки с Drag & Drop.</p>
+      </div>
+      <div class="card">
+        <h3>Кассы, ЭЦП и сканеры ШК</h3>
+        <p>Перезапуск служб АТОЛ и Штрих-М, установка сертификатов Минцифры, проверка сроков ЭЦП и мастер настройки сканеров Honeywell и Zebra с тестом GS1.</p>
+      </div>
     </div>
-    <div class="body">
-      <div class="download-box">
-        <a id="dl-btn" class="btn" href="#">Скачать AltaySystemTools 4.1.exe</a>
-        <div class="meta">Windows 10 / 11 (x64) • Портативный EXE (21.0 МБ) • Установка не требуется</div>
-      </div>
-      <div class="grid">
-        <div class="item">
-          <h3>Мониторинг железа (LIVE)</h3>
-          <p>Модель CPU с ядрами и годом, объём ОЗУ, модель SSD/HDD диска C:, аптайм и сетевой статус.</p>
-        </div>
-        <div class="item">
-          <h3>Подключение к ПК в домене</h3>
-          <p>Быстрый поиск по имени ПК или IP в локальной сети и подключение через Shadow или RDP.</p>
-        </div>
-        <div class="item">
-          <h3>Обслуживание и автообновление</h3>
-          <p>Ручная очистка лишних окон, кэш 1С/браузеров без потери паролей и проверка обновлений с GitHub.</p>
-        </div>
-        <div class="item">
-          <h3>Кассы, ЭЦП и сканеры ШК</h3>
-          <p>Пошаговый мастер настройки Honeywell / Zebra с тестером GS1 и диагностика COM-портов.</p>
-        </div>
-      </div>
-    </div>
-    <div class="footer">Altay System Tools • Для внутреннего использования ИТ-отделом</div>
+    <footer>Altay System Tools • by Drobyshev D.S. • Для внутреннего использования ИТ-отделом</footer>
   </div>
-  <script>
-    document.getElementById("dl-btn").href = [
-      "https:",
-      "",
-      "github.com",
-      "amuzzeych",
-      "altay-system-tools",
-      "releases",
-      "download",
-      "v4.1",
-      "AltaySystemTools.4.1.exe"
-    ].join("/");
-  </script>
 </body>
 </html>
